@@ -1,0 +1,10 @@
+# Ignore markdown documentation files
+*.md
+
+# Ignore any temporary files
+*.tmp
+*.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db

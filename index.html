@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Servicios Generales Viviana - Transporte de carga, alquiler de maquinaria y obras civiles con 15 años de experiencia">
+    <meta name="keywords" content="transporte de carga, maquinaria pesada, obras civiles, Sullana, Perú">
+    <title>Servicios Generales Viviana | Transporte y Construcción</title>
+    <link rel="icon" type="image/png" href="images/LOGOVIVIANANUEVOpequeo.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="fallback-images.css">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "http://schema.org",
+        "@type": "Organization",
+        "name": "Servicios Generales Viviana E.I.R.L",
+        "logo": "images/LOGOVIVIANANUEVOpequeo.png",
+        "url": "https://serviciosgeneralesviviana.com",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "URB. JARDIN 2 ETAPA, MZA. D2 LOTE. 13",
+            "addressLocality": "Sullana",
+            "addressCountry": "PE"
+        },
+        "telephone": "+51969140865"
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="images/logo-navbar.png" alt="Servicios Generales Viviana Logo">
+            </a>
+
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">INICIO</a></li>
+                    <li><a href="#servicios" class="nav-link">SERVICIOS</a></li>
+                    <li><a href="#nosotros" class="nav-link">NOSOTROS</a></li>
+                    <li><a href="#politicas" class="nav-link">POLÍTICAS</a></li>
+                    <li><a href="#certificaciones" class="nav-link">CERTIFICACIONES</a></li>
+                    <li><a href="contact.html" class="nav-link nav-cta">CONTÁCTANOS</a></li>
+                </ul>
+            </div>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <!-- Hero Slider Background -->
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('images/hero-1.jpg')"></div>
+            <div class="hero-slide" style="background-image: url('images/hero-2.jpg')"></div>
+            <div class="hero-slide" style="background-image: url('images/hero-3.jpg')"></div>
+            <div class="hero-slide" style="background-image: url('images/hero-4.jpg')"></div>
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+            <button class="slider-btn prev" aria-label="Anterior">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6" />
+                </svg>
+            </button>
+            <button class="slider-btn next" aria-label="Siguiente">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6" />
+                </svg>
+            </button>
+        </div>
+
+        <!-- Slider Indicators -->
+        <div class="slider-indicators">
+            <span class="indicator active" data-slide="0"></span>
+            <span class="indicator" data-slide="1"></span>
+            <span class="indicator" data-slide="2"></span>
+            <span class="indicator" data-slide="3"></span>
+        </div>
+
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="hero-title animate-fade-in">Bienvenidos a Servicios Generales Viviana</h1>
+                <p class="hero-subtitle typewriter" id="heroSubtitle"
+                    data-texts='["Con nosotros, tu mercancía llegará segura hasta su destino.", "Construimos tus proyectos con calidad y compromiso.", "Maquinaria pesada ideal para tus retos más grandes."]'>
+                </p>
+                <a href="#servicios" class="btn btn-primary animate-fade-in-delay-2">Conocer Servicios</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Desliza</span>
+            <div class="scroll-icon"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestros <span class="text-red">Servicios</span></h2>
+                <p class="section-description">Soluciones integrales para el transporte y construcción</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up">
+                    <div class="service-image" style="background-image: url('images/transporte.jpg')">
+                        <div class="service-overlay"></div>
+                        <div class="service-icon-overlay">
+                            <img src="images/icon-transporte.svg" alt="Transporte" width="40" height="40">
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Transporte de Carga</h3>
+                        <p class="service-description">Transporte nacional e internacional con monitoreo GPS satelital y
+                            Más de 20 años de experiencia en distribución segura.</p>
+                        <ul class="service-features">
+                            <li>Monitoreo GPS en tiempo real</li>
+                            <li>Cobertura nacional e internacional</li>
+                            <li>Flota moderna y segura</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-image" style="background-image: url('images/maquinaria.jpg')">
+                        <div class="service-overlay"></div>
+                        <div class="service-icon-overlay">
+                            <img src="images/icon-maquinaria.svg" alt="Maquinaria" width="40" height="40">
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Alquiler de Maquinaria Pesada</h3>
+                        <p class="service-description">Equipos de última generación para proyectos de construcción y
+                            obras civiles con operadores certificados.</p>
+                        <ul class="service-features">
+                            <li>Maquinaria moderna</li>
+                            <li>Operadores certificados</li>
+                            <li>Mantenimiento garantizado</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-image" style="background-image: url('images/obras.jpg')">
+                        <div class="service-overlay"></div>
+                        <div class="service-icon-overlay">
+                            <img src="images/icon-obras.svg" alt="Obras Civiles" width="40" height="40">
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Ejecución de Obras Civiles</h3>
+                        <p class="service-description">Desarrollo completo de proyectos de infraestructura con
+                            estándares de calidad internacional y personal profesional.</p>
+                        <ul class="service-features">
+                            <li>Personal profesional</li>
+                            <li>Estándares de calidad ISO</li>
+                            <li>Proyectos a medida</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">¿Quiénes <span class="text-red">Somos?</span></h2>
+            </div>
+
+            <div class="about-tabs">
+                <div class="tabs-navigation">
+                    <button class="tab-btn active" data-tab="empresa">
+                        <span class="tab-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                            </svg>
+                        </span>
+                        <span class="tab-label">Quiénes Somos</span>
+                    </button>
+                    <button class="tab-btn" data-tab="mision">
+                        <span class="tab-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                        </span>
+                        <span class="tab-label">Misión</span>
+                    </button>
+                    <button class="tab-btn" data-tab="vision">
+                        <span class="tab-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                        </span>
+                        <span class="tab-label">Visión</span>
+                    </button>
+                </div>
+
+                <div class="tabs-content">
+                    <div class="tab-panel active" id="empresa">
+                        <div class="tab-grid">
+                            <div class="tab-text">
+                                <p>Somos una empresa con más de 20 años de experiencia, dedicada al transporte de carga
+                                    a nivel Nacional e Internacional, alquiler de maquinaria pesada y ejecución de obras
+                                    civiles. Nuestra fortaleza radica en la experiencia que hemos desarrollado brindando
+                                    soluciones integrales a nuestros clientes, respaldados por un equipo de
+                                    colaboradores altamente capacitados, una moderna flota de vehículos con monitoreo
+                                    GPS satelital y maquinaria de última generación.</p>
+                            </div>
+                            <div class="tab-image">
+                                <img src="images/Quienes somos.svg" alt="Quiénes Somos">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" id="mision">
+                        <div class="tab-grid">
+                            <div class="tab-text">
+                                <p>Asumimos el reto de ser una empresa operadora más confiable en la rama del servicio
+                                    de Transporte tanto Nacional e Internacional, apoyándonos con personal profesional y
+                                    una buena infraestructura que permita satisfacer las necesidades de nuestros
+                                    clientes. Como un nuevo reto, la empresa está incursionando en el rubro de Obras y
+                                    Servicios, manteniendo nuestro compromiso con los clientes y nuestra calidad en
+                                    todos los servicios que desarrollemos.</p>
+                            </div>
+                            <div class="tab-image">
+                                <img src="images/Misión.svg" alt="Misión">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-panel" id="vision">
+                        <div class="tab-grid">
+                            <div class="tab-text">
+                                <p>Ser una empresa de Servicio de Transporte Terrestre de mercancías líquida y productos
+                                    en general, con rutas Nacionales e Internacionales, satisfaciendo las necesidades de
+                                    nuestros clientes y del mercado. Buscando la rentabilidad, seguridad y calidad en el
+                                    servicio ofrecido, modernizando nuestra Flota de Unidades e Instalaciones, así como
+                                    proyectarnos a la mejora continua en la ejecución de obras y/o servicios, para
+                                    convertirnos en una de las empresas líderes en este rubro no solo en la región Piura
+                                    sino a nivel Nacional.</p>
+                            </div>
+                            <div class="tab-image">
+                                <img src="images/Vision.svg" alt="Visión">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Policies Section -->
+    <section class="policies" id="politicas">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestras <span class="text-red">Políticas</span></h2>
+                <p class="section-description">Comprometidos con la excelencia y las mejores prácticas</p>
+            </div>
+
+            <div class="policies-grid">
+                <div class="policy-card" data-aos="fade-up">
+                    <div class="policy-image">
+                        <img src="images/polticaambiental.jpg" alt="Política Ambiental">
+                    </div>
+                    <div class="policy-content">
+                        <h3 class="policy-title">Ambiental</h3>
+                        <div class="policy-divider"></div>
+                        <p class="policy-description">SERVICIOS GENERALES VIVIANA E.I.R.L, dedicada al transporte de
+                            mercancías en territorio nacional e internacional...</p>
+                        <a href="files/SGV-POL-002POLTICAAMBIENTAL.pdf" target="_blank" class="btn btn-secondary">Ver
+                            más</a>
+                    </div>
+                </div>
+
+                <div class="policy-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="policy-image">
+                        <img src="images/politicaseguridadysalud.jpg" alt="Seguridad y Salud">
+                    </div>
+                    <div class="policy-content">
+                        <h3 class="policy-title">Seguridad y Salud</h3>
+                        <div class="policy-divider"></div>
+                        <p class="policy-description">Se ha establecido como objetivos de la organización brindar sus
+                            servicios con adecuados estándares de seguridad...</p>
+                        <a href="files/SGV-POL-001POLTICADESEGURIDAD.pdf" target="_blank" class="btn btn-secondary">Ver
+                            más</a>
+                    </div>
+                </div>
+
+                <div class="policy-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="policy-image">
+                        <img src="images/phpThumb_generated_thumbnail.webp" alt="RSE">
+                    </div>
+                    <div class="policy-content">
+                        <h3 class="policy-title">Responsabilidad Social Empresarial</h3>
+                        <div class="policy-divider"></div>
+                        <p class="policy-description">Fundamenta en principios y prácticas que atienden las necesidades
+                            y expectativas de sus grupos de interés...</p>
+                        <a href="files/SGV-POL-015POLTICADERESPONSABILIDADSOCIALEMPRESARIAL.pdf" target="_blank"
+                            class="btn btn-secondary">Ver más</a>
+                    </div>
+                </div>
+
+                <div class="policy-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="policy-image">
+                        <img src="images/image7.png" alt="SGCS BASC">
+                    </div>
+                    <div class="policy-content">
+                        <h3 class="policy-title">SGCS</h3>
+                        <div class="policy-divider"></div>
+                        <p class="policy-description">Política del Sistema de Gestión en Control y Seguridad BASC...</p>
+                        <a href="files/SGV-POL-003POLTICADELSGCSBASC.pdf" target="_blank" class="btn btn-secondary">Ver
+                            más</a>
+                    </div>
+                </div>
+
+                <div class="policy-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="policy-image">
+                        <img src="images/image2.png" alt="SIG">
+                    </div>
+                    <div class="policy-content">
+                        <h3 class="policy-title">Sistema Integrado de Gestión</h3>
+                        <div class="policy-divider"></div>
+                        <p class="policy-description">POLÍTICA INTEGRADA DE GESTIÓN de Seguridad y Salud, Medio Ambiente
+                            y Calidad (HSEQ)</p>
+                        <a href="files/SGV-POL-004POLTICASIG.pdf" target="_blank" class="btn btn-secondary">Ver más</a>
+                    </div>
+                </div>
+
+                <div class="policy-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="policy-image">
+                        <img src="images/image3.png" alt="Anticorrupción">
+                    </div>
+                    <div class="policy-content">
+                        <h3 class="policy-title">Política Anticorrupción</h3>
+                        <div class="policy-divider"></div>
+                        <p class="policy-description">Rechaza toda forma de corrupción aplicando un criterio de
+                            tolerancia cero respecto a cualquier incumplimiento...</p>
+                        <a href="files/SGV-POL-005POLTICAANTICORRUPCION.pdf" target="_blank"
+                            class="btn btn-secondary">Ver más</a>
+                    </div>
+                </div>
+
+                <div class="policy-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="policy-image">
+                        <img src="images/image4.png" alt="Antisoborno">
+                    </div>
+                    <div class="policy-content">
+                        <h3 class="policy-title">Política Antisoborno</h3>
+                        <div class="policy-divider"></div>
+                        <p class="policy-description">Lleva a cabo sus actividades en concordancia con sus valores de
+                            honestidad e integridad...</p>
+                        <a href="files/SGV-POL-006POLTICAANTISOBORNO.pdf" target="_blank" class="btn btn-secondary">Ver
+                            más</a>
+                    </div>
+                </div>
+
+                <div class="policy-card" data-aos="fade-up" data-aos-delay="350">
+                    <div class="policy-image">
+                        <img src="images/image5.png" alt="Calidad">
+                    </div>
+                    <div class="policy-content">
+                        <h3 class="policy-title">Política de Calidad</h3>
+                        <div class="policy-divider"></div>
+                        <p class="policy-description">Es consciente de la importancia que tiene consolidar una cultura
+                            de la calidad en su centro de trabajo...</p>
+                        <a href="files/SGV-POL-017POLTICADECALIDAD.pdf" target="_blank" class="btn btn-secondary">Ver
+                            más</a>
+                    </div>
+                </div>
+
+                <div class="policy-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="policy-image">
+                        <img src="images/image6.png" alt="Ciberseguridad">
+                    </div>
+                    <div class="policy-content">
+                        <h3 class="policy-title">Política de Ciberseguridad</h3>
+                        <div class="policy-divider"></div>
+                        <p class="policy-description">Reconoce la importancia crítica de proteger la información
+                            confidencial y los sistemas contra amenazas cibernéticas...</p>
+                        <a href="files/SGV-POL-020POLTICADECIBERSEGURIDADYTICRESPONSABLE.pdf" target="_blank"
+                            class="btn btn-secondary">Ver más</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications" id="certificaciones">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestras <span class="text-red">Certificaciones</span></h2>
+                <p class="section-description">Garantía de calidad y compromiso con estándares internacionales</p>
+            </div>
+
+            <div class="certifications-grid">
+                <div class="certification-card" data-aos="zoom-in">
+                    <div class="certification-badge">
+                        <img src="images/image15.png" alt="HODELPE">
+                    </div>
+                    <h3 class="certification-title">HODELPE S.A.C</h3>
+                    <div class="certification-divider"></div>
+                    <p class="certification-code">Homologación</p>
+                    <a href="files/CertificadoHOMOLOGACINHODELPE-GRUPOROMERO.pdf" target="_blank"
+                        class="btn btn-outline">Ver Certificado</a>
+                </div>
+
+                <div class="certification-card" data-aos="zoom-in" data-aos-delay="50">
+                    <div class="certification-badge">
+                        <img src="images/image16.png" alt="BASC">
+                    </div>
+                    <h3 class="certification-title">SGCS BASC</h3>
+                    <div class="certification-divider"></div>
+                    <p class="certification-code">Certificación BASC</p>
+                    <a href="files/CERTIFICADOBASC.pdf" target="_blank" class="btn btn-outline">Ver Certificado</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">¿Listo para trabajar con nosotros?</h2>
+                <p class="cta-description">Contáctanos hoy y descubre cómo podemos ayudarte con tus proyectos</p>
+                <a href="contact.html" class="btn btn-primary btn-large">Solicitar Cotización</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <img src="images/logo-footer.png" alt="Logo" class="footer-logo">
+                    <p class="footer-description">Servicios Generales Viviana E.I.R.L</p>
+                    <p class="footer-description">Más de 20 años de experiencia en transporte, maquinaria y obras
+                        civiles.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="footer-title">Servicios</h3>
+                    <ul class="footer-links">
+                        <li><a href="#servicios">Transporte de Carga</a></li>
+                        <li><a href="#servicios">Alquiler de Maquinaria</a></li>
+                        <li><a href="#servicios">Obras Civiles</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="footer-title">Empresa</h3>
+                    <ul class="footer-links">
+                        <li><a href="#nosotros">Quiénes Somos</a></li>
+                        <li><a href="#politicas">Políticas</a></li>
+                        <li><a href="#certificaciones">Certificaciones</a></li>
+                        <li><a href="contact.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="footer-title">Contacto</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            <span>URB. JARDIN 2 ETAPA, MZA. D2 LOTE. 13<br>Sullana - Perú</span>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                            <div>
+                                <a
+                                    href="mailto:transportes@serviciosgeneralesviviana.com">transportes@serviciosgeneralesviviana.com</a>
+                                <a
+                                    href="mailto:obras@serviciosgeneralesviviana.com">obras@serviciosgeneralesviviana.com</a>
+                            </div>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            <a href="tel:+51969140865">+51 969 140 865</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Servicios Generales Viviana E.I.R.L. Todos los derechos reservados.</p>
+                <p class="footer-credits">Desarrollado por Área de Ciberseguridad y TIC</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15" />
+        </svg>
+    </button>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <!-- Chat Button -->
+        <button class="chatbot-button" id="chatbotButton" aria-label="Abrir chat">
+            <svg class="chat-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+            <svg class="close-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18" />
+                <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+            <span class="chat-notification" id="chatNotification">1</span>
+        </button>
+
+        <!-- Chat Window -->
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <div class="chatbot-avatar">
+                        <img src="images/logo-navbar.png" alt="Viviana">
+                    </div>
+                    <div class="chatbot-header-text">
+                        <h4>Servicios Generales Viviana</h4>
+                        <span class="chatbot-status">
+                            <span class="status-dot"></span>
+                            En línea
+                        </span>
+                    </div>
+                </div>
+                <button class="chatbot-close" id="chatbotClose" aria-label="Cerrar chat">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18" />
+                        <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="chatbot-messages" id="chatbotMessages">
+                <!-- Messages will be added dynamically -->
+            </div>
+
+            <div class="chatbot-quick-replies" id="quickReplies">
+                <!-- Quick reply buttons will be added dynamically -->
+            </div>
+
+            <div class="chatbot-input-area">
+                <input type="text" class="chatbot-input" id="chatbotInput" placeholder="Escribe tu mensaje..."
+                    autocomplete="off">
+                <button class="chatbot-send" id="chatbotSend" aria-label="Enviar mensaje">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="22" y1="2" x2="11" y2="13" />
+                        <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
